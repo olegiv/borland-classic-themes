@@ -1,0 +1,21 @@
+{
+  "name": "DOS 16-colour palette",
+  "colors": {
+    "black": "#000000",
+    "blue": "#0000AA",
+    "green": "#00AA00",
+    "cyan": "#00AAAA",
+    "red": "#AA0000",
+    "magenta": "#AA00AA",
+    "brown": "#AA5500",
+    "lightGrey": "#AAAAAA",
+    "darkGrey": "#555555",
+    "lightBlue": "#5555FF",
+    "lightGreen": "#55FF55",
+    "lightCyan": "#55FFFF",
+    "lightRed": "#FF5555",
+    "lightMagenta": "#FF55FF",
+    "yellow": "#FFFF55",
+    "white": "#FFFFFF"
+  }
+}
